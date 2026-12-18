@@ -1,2 +1,3 @@
 # oyun
-kendi yaptıgım oyun
+ai ile yapılmıstır
+
